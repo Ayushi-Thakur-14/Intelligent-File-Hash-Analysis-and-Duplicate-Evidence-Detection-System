@@ -1,0 +1,5 @@
+INTERNAL INCIDENT MEMO #409
+System: Finance File Server (fs-02.internal)
+Finding: Unauthorized USB mass storage mount detected at 03:14:09 UTC.
+Device Serial: KINGSTON-DT-98412A
+Preservation: Read-only logical image created.

@@ -1,0 +1,5 @@
+WITNESS STATEMENT - CASE DF-2026-041
+Date Recorded: 2026-11-18T14:22:00Z
+Investigator: Analyst M. Rao
+Observation: Workstation terminal remained locked between 21:00 and 22:15 UTC.
+Status: Signed original acquisition copy.

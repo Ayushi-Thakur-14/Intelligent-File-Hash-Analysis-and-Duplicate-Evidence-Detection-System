@@ -1,0 +1,6 @@
+{
+  "name": "Forensic Hash Workbench",
+  "description": "Digital forensics tool for chunk-based SHA-256 hashing, exact duplicate evidence detection, integrity verification, CSV reporting, and optional metadata clustering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
